@@ -1,0 +1,15 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+.terraform.lock.hcl
+
+# Sensitive Terraform variables
+*.tfvars
+!example.tfvars
+
+# AWS credentials
+.aws/
+credentials
