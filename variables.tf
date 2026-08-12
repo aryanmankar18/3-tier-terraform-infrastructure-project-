@@ -1,7 +1,3 @@
-# =========================
-# Network
-# =========================
-
 variable "vpc_cidr" {
   type = string
 }
@@ -18,9 +14,6 @@ variable "azs" {
   type = list(string)
 }
 
-# =========================
-# Web Module
-# =========================
 
 variable "web_ami_id" {
   type = string
@@ -42,9 +35,7 @@ variable "web_max_size" {
   type = number
 }
 
-# =========================
-# App Module
-# =========================
+
 
 variable "app_ami_id" {
   type = string
@@ -66,9 +57,6 @@ variable "app_max_size" {
   type = number
 }
 
-# =========================
-# Database Module
-# =========================
 
 variable "allocated_storage" {
   type = number
