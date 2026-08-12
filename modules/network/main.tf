@@ -23,7 +23,6 @@ resource "aws_internet_gateway" "this" {
   vpc_id = aws_vpc.this.id
 }
 
-# Security Groups for each tier (simplified)
 resource "aws_security_group" "web" {
   vpc_id = aws_vpc.this.id
 ingress {
