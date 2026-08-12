@@ -1,6 +1,3 @@
-# =========================
-# Network Module
-# =========================
 
 vpc_cidr = "10.0.0.0/16"
 
@@ -19,29 +16,21 @@ azs = [
   "ap-south-1b"
 ]
 
-# =========================
-# Web Module
-# =========================
 
-web_ami_id = "ami-xxxxxxxxxxxxxxxxx"
+web_ami_id = "ami-035827357e3c7e810"
 web_instance_type = "t3.micro"
 web_desired_capacity = 2
 web_min_size = 1
 web_max_size = 3
 
-# =========================
-# App Module
-# =========================
 
-app_ami_id = "ami-xxxxxxxxxxxxxxxxx"
+
+app_ami_id = "ami-035827357e3c7e810"
 app_instance_type = "t3.micro"
 app_desired_capacity = 2
 app_min_size = 1
 app_max_size = 3
 
-# =========================
-# Database Module
-# =========================
 
 allocated_storage = 20
 storage_type = "gp3"
@@ -53,10 +42,10 @@ db_instance_class = "db.t3.micro"
 
 db_name = "production"
 db_username = "admin"
-db_password = "changeMeNow!"
+db_password = "Pass123"
 
 multi_az = false
 publicly_accessible = false
-backup_retention_period = 7
+backup_retention_period = 0
 deletion_protection = false
 skip_final_snapshot = true
